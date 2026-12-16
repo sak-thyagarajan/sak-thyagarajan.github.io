@@ -152,7 +152,7 @@ nav_order: 4
   <h2>Masters students</h2>
 
   <ul class="people-list">
-    <li>Ankit Kapoor (March 2025)</li>
+    <li>Lucian Zheng (March 2026)</li>
   </ul>
 </div>
 
@@ -160,9 +160,9 @@ nav_order: 4
   <h2>Honours students</h2>
 
   <ul class="people-list">
-    <li>Anthony Tran (July 2025)</li>
-    <li>Andrew Cao (March 2026)</li>
-    <li>Nguyen Dao (March 2026)</li>
+    <li>Andrew Cao (Graduated November 2026)</li>
+    <li>Nguyen Dao (Graduated November 2026)</li>
+    <li>Anthony Tran (Graduated July 2026)</li>
   </ul>
 </div>
 
