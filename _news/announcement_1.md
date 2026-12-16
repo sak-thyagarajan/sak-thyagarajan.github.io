@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded ARC Linkage grant for "Enhancing Privacy in Accountable Blockchain Technology" in partnership with Redbelly Network
+Awarded **ARC Linkage grant 2026 Round 1** for "Enhancing Privacy in Accountable Blockchain Technology" in partnership with Redbelly Network
